@@ -54,7 +54,7 @@ async function uploadToSpace(file) {
 
   form.append('files', blob, file.originalname || 'image.jpg');
 
-  const response = await fetch(${VTON_SPACE}/gradio_api/upload, {
+  const response = await fetch($DIL1/gradio_api/upload, {
     method: 'POST',
     body: form,
   });
